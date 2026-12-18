@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <rect width="720" height="360" rx="24" fill="#f8f0ea"/><rect x="29" y="25" width="662" height="310" rx="19" fill="#fffdfa" stroke="#e8d7cf"/>
+  <text x="54" y="58" fill="#765e54" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">SESSION ESTIMATE · LOCAL CAMERA VIEW</text>
+  <rect x="53" y="78" width="321" height="229" rx="14" fill="#f1e8e1"/><rect x="68" y="93" width="291" height="198" rx="10" fill="#e7ded6"/>
+  <path d="M111 278c10-51 49-73 103-73s94 22 105 73" fill="#c7aa98"/><ellipse cx="215" cy="161" rx="53" ry="62" fill="#ebc8b4"/>
+  <path d="M170 151c15-17 74-20 91 0M191 174h12m25 0h12m-34 22q10 9 20 0" fill="none" stroke="#8d685a" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#e98663"><circle cx="174" cy="143" r="3"/><circle cx="190" cy="131" r="3"/><circle cx="215" cy="126" r="3"/><circle cx="240" cy="131" r="3"/><circle cx="256" cy="143" r="3"/><circle cx="184" cy="160" r="3"/><circle cx="203" cy="156" r="3"/><circle cx="226" cy="156" r="3"/><circle cx="247" cy="160" r="3"/><circle cx="190" cy="181" r="3"/><circle cx="215" cy="185" r="3"/><circle cx="239" cy="181" r="3"/><circle cx="201" cy="202" r="3"/><circle cx="229" cy="202" r="3"/></g>
+  <g stroke="#efad92" stroke-width="1"><path d="m174 143 16-12 25-5 25 5 16 12m-82 0 10 17 19-4 23 0 21 4 9-17m-72 17 6 21 25 4 24-4 7-21m-56 21 11 21 28 0 27-21m-66-45 29 13 27-13m-56 13 31 21 25-21m-50 21 25 21 25-21"/></g>
+  <rect x="394" y="78" width="267" height="229" rx="14" fill="#fff9f5" stroke="#ead8cf"/>
+  <text x="415" y="108" fill="#70584d" font-family="Arial,sans-serif" font-size="10" font-weight="700">SMOOTHED SESSION ESTIMATE</text>
+  <circle cx="526" cy="174" r="48" fill="none" stroke="#efe2d9" stroke-width="10"/><path d="M526 126a48 48 0 1 1-41 73" fill="none" stroke="#e89972" stroke-width="10" stroke-linecap="round"/><text x="506" y="178" fill="#44362f" font-family="Arial,sans-serif" font-size="25" font-weight="700">72</text><text x="504" y="195" fill="#8b7770" font-family="Arial,sans-serif" font-size="9">estimate</text>
+  <path d="M418 254h220" stroke="#eadbd3"/><path d="M420 280h19m11-15h18m11 10h18m11-25h18m11 11h18m11 12h18m11-21h18m11 16h18m11-9h18" stroke="#df916f" stroke-width="4" stroke-linecap="round"/>
+  <text x="415" y="235" fill="#86756d" font-family="Arial,sans-serif" font-size="9">Post-session trend · heuristic only</text>
+</svg>

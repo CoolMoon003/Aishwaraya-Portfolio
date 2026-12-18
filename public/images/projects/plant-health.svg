@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <defs><linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#9cba91"/><stop offset="1" stop-color="#5d856c"/></linearGradient></defs>
+  <rect width="720" height="360" rx="24" fill="#f5f2e9"/><circle cx="546" cy="176" r="139" fill="#e5eadc"/>
+  <rect x="34" y="31" width="652" height="298" rx="20" fill="#fffdfa" stroke="#e2dfd1"/>
+  <text x="60" y="68" fill="#6b705b" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">PLANT HEALTH · IMAGE ASSESSMENT</text>
+  <rect x="59" y="91" width="254" height="207" rx="14" fill="#f1f0e8" stroke="#e4e0d4"/><path d="M85 269c57-49 90-93 130-151" fill="none" stroke="#779477" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 207c-39 6-73-9-83-39 31-18 70-12 83 39Zm45-50c-6-38 10-69 41-78 16 31 8 67-41 78Zm-18 36c13-34 44-50 73-40-6 34-32 55-73 40Zm-45 47c-35 8-66-7-78-36 28-19 62-13 78 36Z" fill="url(#leaf)" stroke="#66876e" stroke-width="2"/>
+  <path d="M132 190 96 175m108-23 27-55m-25 91 45-37m-63 81-40-34" stroke="#edf0df" stroke-width="2"/>
+  <rect x="83" y="109" width="65" height="22" rx="7" fill="#fffdfa"/><text x="96" y="124" fill="#60735e" font-family="Arial,sans-serif" font-size="9">Leaf input</text>
+  <path d="M320 190h38" stroke="#d08a64" stroke-width="2"/><path d="m354 185 8 5-8 5" fill="#d08a64"/>
+  <rect x="372" y="92" width="275" height="88" rx="14" fill="#f8f6ef" stroke="#e3dfd1"/><text x="394" y="119" fill="#6d705d" font-family="Arial,sans-serif" font-size="10" font-weight="700">IMAGE CLASSIFIER</text><text x="394" y="145" fill="#39433a" font-family="Arial,sans-serif" font-size="16" font-weight="700">MobileNetV3-Small</text><text x="394" y="165" fill="#82816f" font-family="Arial,sans-serif" font-size="10">4 supported leaf classes</text>
+  <rect x="372" y="195" width="275" height="103" rx="14" fill="#f8f6ef" stroke="#e3dfd1"/><text x="394" y="221" fill="#6d705d" font-family="Arial,sans-serif" font-size="10" font-weight="700">OPTIONAL SOIL SCREENING</text><g fill="#7e9a7c"><circle cx="403" cy="252" r="8"/><circle cx="433" cy="252" r="8"/><circle cx="463" cy="252" r="8"/></g><text x="393" y="279" fill="#717365" font-family="Arial,sans-serif" font-size="9">N · P · K</text><path d="M506 252h40" stroke="#c8bda8" stroke-width="2"/><rect x="557" y="237" width="69" height="30" rx="9" fill="#e5eddf"/><text x="571" y="256" fill="#5b735c" font-family="Arial,sans-serif" font-size="9">Separate</text>
+</svg>

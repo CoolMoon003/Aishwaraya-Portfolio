@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff8f2"/><stop offset="1" stop-color="#f2d5c7"/></linearGradient></defs>
+  <rect width="720" height="360" rx="24" fill="url(#sky)"/><circle cx="595" cy="71" r="33" fill="#f3a47f" opacity=".62"/>
+  <path d="M0 245 118 105l70 82 92-112 110 164 83-98 116 135 131-99v183H0Z" fill="#c6a889" opacity=".56"/>
+  <path d="m0 278 138-114 80 68 116-127 120 153 85-97 87 85 94-45v159H0Z" fill="#93a796" opacity=".76"/>
+  <path d="m0 308 132-77 90 38 100-77 130 90 100-71 83 63 85-39v125H0Z" fill="#718a7a" opacity=".78"/>
+  <path d="m90 205 49-41 31 27 67-70 66 64m19-57 37 44 31-23m104 48 30-35 38 34" fill="none" stroke="#fff9f3" stroke-width="3" opacity=".75"/>
+  <rect x="34" y="27" width="263" height="56" rx="14" fill="#fffdfa" stroke="#e4d0c3"/><text x="54" y="51" fill="#71584d" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">MEGHALAYA · TERRAIN RISK</text><text x="54" y="70" fill="#382c28" font-family="Arial,sans-serif" font-size="13" font-weight="700">Elevation + rainfall context</text>
+  <rect x="496" y="29" width="185" height="107" rx="14" fill="#fffdfa" stroke="#e3cbbd"/><text x="516" y="54" fill="#735e52" font-family="Arial,sans-serif" font-size="10" font-weight="700">RAINFALL TRIGGER</text><path d="M516 112c15-20 27-9 39-25s26 11 39-5 24-1 35-18 27 9 39-4" fill="none" stroke="#e98663" stroke-width="3"/><path d="M516 119h142" stroke="#dfc7ba"/>
+  <g fill="#ef7d5d"><circle cx="244" cy="188" r="7"/><circle cx="375" cy="165" r="6"/><circle cx="517" cy="224" r="7"/></g><g fill="#fff" stroke="#dc7453" stroke-width="2"><circle cx="244" cy="188" r="13"/><circle cx="375" cy="165" r="12"/><circle cx="517" cy="224" r="13"/></g>
+  <path d="M244 201v27m131-51v32m142 28v25" stroke="#dc7453" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="34" y="277" width="263" height="55" rx="13" fill="#fffdfa" stroke="#e4d0c3"/><text x="53" y="300" fill="#735e52" font-family="Arial,sans-serif" font-size="10" font-weight="700">SUSCEPTIBILITY LAYERS</text><rect x="53" y="310" width="27" height="8" rx="4" fill="#82967c"/><rect x="87" y="310" width="27" height="8" rx="4" fill="#b5ac7d"/><rect x="121" y="310" width="27" height="8" rx="4" fill="#e8a075"/><rect x="155" y="310" width="27" height="8" rx="4" fill="#d9785f"/>
+</svg>
