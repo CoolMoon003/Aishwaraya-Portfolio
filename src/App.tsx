@@ -11,7 +11,6 @@ const certificates = {
   3: { src: '/certificate/3.png', title: 'Coimbatore Hackathon' },
   4: { src: '/certificate/4.png', title: 'Ideathon' },
   5: { src: '/certificate/5.png', title: 'Dexian Internship Certificate' },
-  6: { src: '/certificate/6.png', title: 'NAMO Trophy' },
 } as const
 
 const links = [
@@ -88,7 +87,7 @@ const projects: Project[] = [
     evaluation: 'The repository documents an internal 18-case experimental benchmark with 0 invalid citations and groundedness of 0.897 (26/29). This is a small internal benchmark, not production validation.',
     limitations: 'The repository describes a demo over its supplied corpus, not evidence of production deployment. The internal benchmark is limited in size, and performance outside the documented domain is not established.',
     future: 'Broaden independently reviewed evaluation, stress-test concurrent transcript updates, measure end-to-end latency on representative devices and expand corpus-domain coverage.',
-    href: 'https://github.com/CoolMoon003/Streaming_Live_Rag',
+    href: 'https://github.com/Telepathy-004/Streaming_Live_Rag',
   },
   {
     index: '02',
@@ -117,7 +116,7 @@ const projects: Project[] = [
     evaluation: 'The supplied project brief reports a Random Forest benchmark of 79.15% accuracy and 80.42% F1 with geographic block-based splits. These are experimental model results, not field validation.',
     limitations: 'This is not a live early-warning system. Historical model evaluation does not establish operational warning performance or field accuracy; data coverage and spatial resolution constrain interpretation.',
     future: 'Validate with independent geographic and temporal data, document uncertainty, improve operational rainfall feeds and evaluate with local domain experts before any warning-oriented use.',
-    href: 'https://github.com/CoolMoon003/LandslideAI',
+    href: 'https://github.com/Telepathy-004/LandslideAI',
   },
   {
     index: '03',
@@ -145,7 +144,7 @@ const projects: Project[] = [
     evaluation: 'The public README documents prototype behavior and explicitly limits the optional priority model to a small baseline-derived sample. No validated real-world repair accuracy or optimization outcome is claimed.',
     limitations: 'This is a prototype. Demo role selection is not production authentication; reports and contextual data can be incomplete or synthetic; priority scores are decision support, not municipal policy or repair commitments.',
     future: 'Validate with genuine, consented repair outcomes; define a defensible outcome target; strengthen authentication and audit controls; assess coverage and fairness with stakeholders.',
-    href: 'https://github.com/CoolMoon003/CivicPriorityAi',
+    href: 'https://github.com/Telepathy-004/CivicPriorityAi',
   },
   {
     index: '04',
@@ -173,7 +172,7 @@ const projects: Project[] = [
     evaluation: 'The repository README describes the core scrape → store → analyze → dashboard → resume match → roadmap → admin flow as functional end-to-end. No ranking-quality benchmark is published.',
     limitations: 'The project documents remaining responsive-layout and release polish. Scraper availability, listing freshness and keyword-based parsing/matching can affect results; this is not a guarantee of job suitability.',
     future: 'Add a documented freshness policy, normalize job skills and locations, evaluate match quality with reviewed examples and complete responsive/release validation.',
-    href: 'https://github.com/CoolMoon003/job-market-intelligence',
+    href: 'https://github.com/Telepathy-004/job-market-intelligence',
   },
   {
     index: '05',
@@ -201,7 +200,7 @@ const projects: Project[] = [
     evaluation: 'The README reports a candidate-model result of 54/56 (96.43%) on a held-out 56-image test set; the earlier production checkpoint scored 35/56 (62.50%) on the same set. This small experiment is not field validation, and candidate integration with the full verifier is unconfirmed.',
     limitations: 'Only four classes are supported. The test set is small; real-world field performance is unknown. Soil thresholds are provisional, and the app is an academic prototype, not professional agricultural diagnosis.',
     future: 'Validate the full verifier/classifier pipeline, use larger independently collected images, improve unsupported-image rejection and review soil rules with reliable agronomic sources.',
-    href: 'https://github.com/CoolMoon003/PlantHealthWebsite',
+    href: 'https://github.com/Telepathy-004/PlantHealthWebsite',
   },
   {
     index: '06',
@@ -227,6 +226,7 @@ const projects: Project[] = [
     evaluation: 'No verified quantitative evaluation or benchmark was supplied for this project.',
     limitations: 'The score is an experimental estimate, not a definitive measure of attention, learning, engagement or mental state. Camera-derived signals can be noisy and context-dependent.',
     future: 'Evaluate robustness across camera positions and accessibility needs, make uncertainty prominent, minimize or avoid stored video and study use with appropriate consent and safeguards.',
+    href: 'https://github.com/Telepathy-004/Student-Attention-Detection',
   },
 ]
 
@@ -532,7 +532,6 @@ function App() {
             <Reveal className="achievement-card glass-card" delay={0.04} interactive><span className="achievement-symbol">02</span><div className="achievement-copy"><h3>IIMUN Gold Medalist</h3><button className="achievement-certificate-button" type="button" onClick={() => openCertificate(2)}>View Certificate <ArrowIcon diagonal /></button></div></Reveal>
             <Reveal className="achievement-card glass-card" delay={0.08} interactive><span className="achievement-symbol">03</span><div className="achievement-copy"><h3>Coimbatore Hackathon</h3><button className="achievement-certificate-button" type="button" onClick={() => openCertificate(3)}>View Certificate <ArrowIcon diagonal /></button></div></Reveal>
             <Reveal className="achievement-card glass-card" delay={0.12} interactive><span className="achievement-symbol">04</span><div className="achievement-copy"><h3>Ideathon</h3><button className="achievement-certificate-button" type="button" onClick={() => openCertificate(4)}>View Certificate <ArrowIcon diagonal /></button></div></Reveal>
-            <Reveal className="achievement-card glass-card" delay={0.16} interactive><span className="achievement-symbol">05</span><div className="achievement-copy"><h3>NAMO Trophy</h3><button className="achievement-certificate-button" type="button" onClick={() => openCertificate(6)}>View Certificate <ArrowIcon diagonal /></button></div></Reveal>
           </div>
         </section>
 
