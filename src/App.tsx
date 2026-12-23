@@ -522,7 +522,7 @@ function App() {
 
         <section className="section-wrap content-section education-section" id="education">
           <Reveal className="section-heading"><p className="eyebrow"><span className="section-number">05</span> EDUCATION</p><h2>Grounded in <em>software engineering.</em></h2></Reveal>
-          <Reveal className="education-card glass-card"><div className="education-badge">VIT</div><div className="education-main"><p className="eyebrow">VELLORE INSTITUTE OF TECHNOLOGY</p><h3>Integrated M.Tech Software Engineering</h3><p>Vellore, Tamil Nadu, India</p></div><div className="education-meta"><span>2023—2028</span><span>CGPA <strong>7.73</strong></span></div></Reveal>
+          <Reveal className="education-card glass-card"><div className="education-badge">VIT</div><div className="education-main"><p className="eyebrow">VELLORE INSTITUTE OF TECHNOLOGY</p><h3>Integrated M.Tech Software Engineering</h3><p>Vellore, Tamil Nadu, India</p></div><div className="education-meta"><span>2023—2028</span></div></Reveal>
         </section>
 
         <section className="section-wrap content-section achievements-section" id="achievements">
